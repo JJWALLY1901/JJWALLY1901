@@ -1,61 +1,59 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=F7F7F7&background=1A1B27&center=true&vCenter=true&width=850&lines=Hola%2C+soy+Juan+Flores!;Ingeniero+de+Sistemas+%F0%9F%92%BB;Technical+Leader+%26+Developer+%F0%9F%9A%80;Automatizaci%C3%B3n+y+Tecnolog%C3%ADa+%F0%9F%A4%96;Producci%C3%B3n+y+Contenido+Deportivo+%E2%9A%BD;Sports+Analytics+%F0%9F%93%8A" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=F7F7F7&background=1A1B27&center=true&vCenter=true&width=850&lines=Hola%2C+soy+Juan+Orme%C3%B1o+Flores!;Ingeniero+de+Sistemas+%F0%9F%92%BB;Frontend+Developer+%26+Tech+Lead+%F0%9F%9A%80;Automatizaci%C3%B3n+y+Operaciones+Media+%F0%9F%A4%96;Sports+Analytics+%26+Digital+Media+%E2%9A%BD%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
 <h1 align="center">👋 ¡Qué tal! Soy Juan Ormeño</h1>
-<h3 align="center">💻 Ingeniero de Sistemas · 🚀 Developer · 🤖 Automatización · ⚽ Contenido Deportivo</h3>
+<h3 align="center">💻 Ingeniero de Sistemas · 🚀 Frontend & Automation Dev · ⚽ Sports Media & Analytics</h3>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/juanflores1901" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ## 👨‍💻 Sobre mí
-Soy un desarrollador autodidacta. Simplemente disfruto escribiendo código y creando cosas. Siento curiosidad por las nuevas tecnologías, así que dedico mucho tiempo a aprender y mantenerme al día.
 
-No lo sé todo, pero aprendo rápido.
----
+Ingeniero de Sistemas apasionado por construir software que resuelve cuellos de botella reales. Me muevo en la intersección entre el **desarrollo web moderno**, la **automatización de operaciones críticas (TV/Streaming)** y el **ecosistema digital deportivo**. 
+
+Disfruto transformando procesos manuales complejos en flujos automatizados y plataformas ágiles. Tengo mentalidad de aprendizaje continuo: si una herramienta o tecnología aporta valor al proyecto, la domino e implemento rápido.
 
 ## 💼 Experiencia Destacada
 
-* **NIX MEDIA | Full Stack Developer** *(jun 2026 - Presente)*
-  Coordinación de requerimientos de producción y desarrollo de sistemas internos (CRUDs y flujos) con *Google Apps Script y Sheets* para automatizar asignaciones de personal, turnos operativos e ingesta de datos.
-* **Fundación CALMA | Team Leader & Frontend Developer** *(may 2025 - nov 2025)*
-  Liderazgo técnico bajo la metodología Scrum. Estandaricé arquitecturas con Tailwind CSS y desarrollé plataformas web clínicas y operativas utilizando *React.js y Next.js*.
-
----
+* **NIX MEDIA | Media Operations Coordinator & Full Stack Developer** *(jun 2026 - Presente)*  
+  Arquitectura y desarrollo de sistemas internos, matrices operativas e interfaces interactivas (*HTML5, Tailwind CSS, JavaScript y Google Apps Script*). Automatización integral de programación de turnos, logística vehicular, control de horas de transmisión y generación dinámica de reportes y acreditaciones.
+* **Fundación CALMA | Frontend Team Leader & Developer** *(may 2025 - nov 2025)*  
+  Liderazgo de equipo técnico bajo metodología ágil Scrum. Estandarización de arquitecturas escalables con *Tailwind CSS* y desarrollo de plataformas web clínicas y operativas conectadas a APIs RESTful utilizando *React.js y Next.js*.
 
 ## 🚀 Proyectos y Ecosistema Digital
 
-* **⚙️ Ecosistema de Automatización:** Creación de múltiples suites internas para la gestión de requerimientos, turnos y notificaciones automatizadas en operaciones de TV/Streaming, integrando bases de datos y exportación de reportes PDF.
-* **⚽ Medios Deportivos (El Hincha Blanquiazul, Gallo Freestyle, Dale Fútbol Perú):** Fundador y gestor de plataformas deportivas. Cobertura de Copa Libertadores, Liga Femenina y torneos locales. Gestión de comunidades digitales con impacto en más de **+1M de seguidores** sumados.
-
----
+* **⚙️ Suites de Automatización & Broadcast Ops:** Desarrollo de plataformas operativas a medida para producción televisiva y streaming. Incluye cronogramas Gantt dinámicos, motores CRUD sobre Google Workspace, validación de datos en tiempo real y exportación automatizada de documentación técnica.
+* **⚽ Ecosistema de Medios Deportivos (*El Hincha Blanquiazul, Dale Fútbol Perú, Gallo Freestyle*):** Fundador y director de medios digitales deportivos. Gestión de comunidades que superan el **+1M de seguidores acumulados** (creado en 2014 y escalado activamente desde 2021), con coberturas acreditadas en Liga 1, Copa Libertadores, Liga Femenina y vóley peruano.
 
 ## 🛠️ Stack Tecnológico
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nextjs,tailwindcss,git,github,figma,mysql,bash,linkedin,instagram,gmail,trello,leetcode&theme=dark&perline=7" alt="Stack Tecnológico" />
+    <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwindcss,html,css,python,bash,mysql,git,github,vscode,figma&theme=dark&perline=7" alt="Stack Tecnológico" />
   </a>
 </p>
 
-* **Desarrollo Web:** React.js, Next.js, JavaScript, Tailwind CSS, HTML/CSS.
-* **Backend & Automatización:** Python, Google Apps Script, Bash, REST APIs, MySQL.
-* **Data & Digital:** Pandas, Google Analytics, Sports Analytics.
-* **Herramientas & Metodologías:** Figma, CapCut, Canva, Scrum, Liderazgo Técnico.
+* **Frontend & UI:** React.js, Next.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Figma.
+* **Backend & Automatización:** Google Apps Script (Clasp), Python, Bash Shell, REST APIs, SheetJS, MySQL.
+* **Data & Producto Digital:** Sports Data Analytics, Pandas, Google Analytics, SEO/Content Strategy.
+* **Gestión & Flujo de Trabajo:** Liderazgo Técnico, Scrum, Git/GitHub, Notion, Producción Audiovisual (Canva / CapCut).
 
----
+## 🎓 Educación y Formación Complementaria
 
-## 🎓 Educación y Certificaciones
-* **Ingeniería de Sistemas** — Egresado, Universidad Nacional Federico Villarreal.
-* **Data Analytics en el Fútbol** — Sports Data Campus (2026).
-* **Certificaciones:** IA Fundamentos (IBM/Cisco), Backend con Python, Bash Shell, Business & E-commerce Analytics.
-
----
+* **Ingeniería de Sistemas** — *Egresado, Universidad Nacional Federico Villarreal (UNFV).*
+* **Diplomado en Data Analytics en el Fútbol** — *Sports Data Campus (2026).*
+* **Diplomado Internacional en Periodismo Deportivo** — *Universidad San Ignacio de Loyola - USIL (2021).*
+* **Certificaciones & Cursos:** Diplomado en Marketing Digital, Fundamentos de IA (IBM/Cisco), Backend con Python, Bash Shell, Business & E-commerce Analytics.
 
 ## 🔗 Conectemos
 
-¿Buscas sumar talento a tu equipo o tienes una idea en mente? Escríbeme directamente por **[LinkedIn](https://www.linkedin.com/in/juanflores1901)**.
+¿Buscas optimizar las operaciones técnicas de tu equipo, desarrollar una plataforma web o colaborar en proyectos de tecnología y deporte? Conversemos por **[LinkedIn](https://www.linkedin.com/in/juanflores1901)**.
 
 <p align="center">
   <i>"La innovación real surge en el punto exacto donde la tecnología y la pasión por el deporte se cruzan para conectar con las personas."</i><br>
-  — Juan Flores
+  <b>— Juan Ormeño</b>
 </p>
